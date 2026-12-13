@@ -1,0 +1,199 @@
+{
+  "basic": [
+    {
+      "id": "T01",
+      "label": "T01 标准",
+      "ok": true,
+      "venue": "V01",
+      "total_cents": 8000,
+      "remaining_cents": 42000,
+      "slots": [
+        10,
+        33,
+        33,
+        34,
+        10
+      ],
+      "owners": [
+        "李明",
+        "王芳",
+        "张伟",
+        "陈晨"
+      ],
+      "verdict": "通过",
+      "issues": []
+    },
+    {
+      "id": "T02",
+      "label": "T02 预算不足",
+      "ok": true,
+      "venue": "V01",
+      "total_cents": 8000,
+      "remaining_cents": -3000,
+      "slots": [
+        10,
+        33,
+        33,
+        34,
+        10
+      ],
+      "owners": [
+        "李明",
+        "王芳",
+        "张伟",
+        "陈晨"
+      ],
+      "verdict": "需修改",
+      "issues": [
+        "预算不足，固定清单费用超过预算"
+      ]
+    },
+    {
+      "id": "T03",
+      "label": "T03 容量不足",
+      "ok": true,
+      "venue": null,
+      "total_cents": 42000,
+      "remaining_cents": 158000,
+      "slots": [
+        10,
+        33,
+        33,
+        34,
+        10
+      ],
+      "owners": [
+        "李明",
+        "王芳",
+        "张伟",
+        "陈晨"
+      ],
+      "verdict": "需修改",
+      "issues": [
+        "当前教学资源没有容量满足人数的场地"
+      ]
+    },
+    {
+      "id": "T04",
+      "label": "T04 需要更大场地",
+      "ok": true,
+      "venue": "V02",
+      "total_cents": 24000,
+      "remaining_cents": 26000,
+      "slots": [
+        10,
+        33,
+        33,
+        34,
+        10
+      ],
+      "owners": [
+        "李明",
+        "王芳",
+        "张伟",
+        "陈晨"
+      ],
+      "verdict": "通过",
+      "issues": []
+    },
+    {
+      "id": "T05",
+      "label": "T05 目标缺失",
+      "ok": true,
+      "venue": "V01",
+      "total_cents": 8000,
+      "remaining_cents": 42000,
+      "slots": [
+        10,
+        33,
+        33,
+        34,
+        10
+      ],
+      "owners": [
+        "李明",
+        "王芳",
+        "张伟",
+        "陈晨"
+      ],
+      "verdict": "需补充",
+      "issues": []
+    },
+    {
+      "id": "T06",
+      "label": "T06 自定义读书会",
+      "ok": true,
+      "venue": "V02",
+      "total_cents": 21000,
+      "remaining_cents": 9000,
+      "slots": [
+        10,
+        23,
+        23,
+        24,
+        10
+      ],
+      "owners": [
+        "同学甲",
+        "同学乙",
+        "同学甲",
+        "同学乙"
+      ],
+      "verdict": "通过",
+      "issues": []
+    }
+  ],
+  "extended": [
+    {
+      "id": "E02-GOOD",
+      "label": "E02 标准输入（status=10）",
+      "ok": true,
+      "verdict": "通过",
+      "converted": {
+        "name": "班级学习经验分享会",
+        "purpose": "交流学习方法并分享时间管理经验，每组展示一个可实践的方法。",
+        "participants": 30,
+        "duration_minutes": 120,
+        "budget_cents": 50000,
+        "organizers": [
+          "李明",
+          "王芳",
+          "张伟",
+          "陈晨",
+          "刘洋",
+          "赵宁"
+        ]
+      }
+    },
+    {
+      "id": "E02-STATUS-101",
+      "label": "E02 状态 101（未收齐）",
+      "ok": true,
+      "error": "活动资料尚未完成收集或确认，本次不生成方案；请查看提问器的缺失提示，重新补充完整需求"
+    },
+    {
+      "id": "E02-BUDGET-RANGE",
+      "label": "E02 预算区间",
+      "ok": true,
+      "error": "预算必须是0到10000元之间的明确金额，例如500或500.50"
+    },
+    {
+      "id": "E02-BUDGET-3DEC",
+      "label": "E02 预算三位小数",
+      "ok": true,
+      "error": "预算最多保留两位小数，例如500.50；请勿输入约数或金额区间"
+    },
+    {
+      "id": "E02-DUP-NAME",
+      "label": "E02 筹备人员重名",
+      "ok": true,
+      "error": "筹备人员姓名重复，请确认后重新提供"
+    },
+    {
+      "id": "E02-PARTICIPANTS-OUT",
+      "label": "E02 人数越界",
+      "ok": true,
+      "error": "请提供参与人数，必须为1到1000之间的整数"
+    }
+  ]
+}
