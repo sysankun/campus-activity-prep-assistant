@@ -1,0 +1,82 @@
+{
+  "E02-GOOD": {
+    "label": "E02 标准输入（status=10）",
+    "args": {
+      "status": 10,
+      "name": "班级学习经验分享会",
+      "purpose": "交流学习方法并分享时间管理经验，每组展示一个可实践的方法。",
+      "participants": 30,
+      "duration_minutes": 120,
+      "budget_yuan": "500",
+      "organizers_text": "李明,王芳,张伟,陈晨,刘洋,赵宁"
+    },
+    "expect_error": false,
+    "expect_budget_cents": 50000,
+    "expect_organizers": 6
+  },
+  "E02-STATUS-101": {
+    "label": "E02 状态 101（未收齐）",
+    "args": {
+      "status": 101,
+      "name": "班级学习经验分享会",
+      "purpose": "交流学习方法。",
+      "participants": 30,
+      "duration_minutes": 120,
+      "budget_yuan": "500",
+      "organizers_text": "李明,王芳"
+    },
+    "expect_error": true
+  },
+  "E02-BUDGET-RANGE": {
+    "label": "E02 预算区间",
+    "args": {
+      "status": 10,
+      "name": "班级学习经验分享会",
+      "purpose": "交流学习方法。",
+      "participants": 30,
+      "duration_minutes": 120,
+      "budget_yuan": "500到800",
+      "organizers_text": "李明,王芳"
+    },
+    "expect_error": true
+  },
+  "E02-BUDGET-3DEC": {
+    "label": "E02 预算三位小数",
+    "args": {
+      "status": 10,
+      "name": "班级学习经验分享会",
+      "purpose": "交流学习方法。",
+      "participants": 30,
+      "duration_minutes": 120,
+      "budget_yuan": "500.555",
+      "organizers_text": "李明,王芳"
+    },
+    "expect_error": true
+  },
+  "E02-DUP-NAME": {
+    "label": "E02 筹备人员重名",
+    "args": {
+      "status": 10,
+      "name": "班级学习经验分享会",
+      "purpose": "交流学习方法。",
+      "participants": 30,
+      "duration_minutes": 120,
+      "budget_yuan": "500",
+      "organizers_text": "李明,李明"
+    },
+    "expect_error": true
+  },
+  "E02-PARTICIPANTS-OUT": {
+    "label": "E02 人数越界",
+    "args": {
+      "status": 10,
+      "name": "班级学习经验分享会",
+      "purpose": "交流学习方法。",
+      "participants": 2000,
+      "duration_minutes": 120,
+      "budget_yuan": "500",
+      "organizers_text": "李明,王芳"
+    },
+    "expect_error": true
+  }
+}
