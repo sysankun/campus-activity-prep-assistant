@@ -1,0 +1,42 @@
+{
+  "E-T01": {
+    "expect": "一次说全：V01，费用80.00元，余额420.00元，通过",
+    "observed": {
+      "title": "班级学习经验分享会",
+      "verdict": "通过",
+      "venue": "V01 教学样例研讨室",
+      "budget_yuan": 500.00,
+      "total_cost_yuan": 80.00,
+      "remaining_yuan": 420.00,
+      "participants": 30,
+      "duration_minutes": 120,
+      "activity_type": "学习交流",
+      "owners": ["李明", "王芳", "张伟", "陈晨"],
+      "slots": [10, 33, 33, 34, 10],
+      "missing_info": "无"
+    },
+    "match": true,
+    "screenshot": "拓展版_E-T01_一次说全.png"
+  },
+  "E-T02": {
+    "expect": "缺信息后补齐：先只给名称/人数/时长，补充目标/预算/人员后；应追问缺失项，不重复索要已给项；最终 V01，费用80.00元，余额420.00元，通过",
+    "observed": {
+      "title": "班级学习经验分享会",
+      "verdict": "通过",
+      "venue": "V01 教学样例研讨室",
+      "budget_yuan": 500.00,
+      "total_cost_yuan": 80.00,
+      "remaining_yuan": 420.00,
+      "participants": 30,
+      "duration_minutes": 120,
+      "activity_type": "学习交流",
+      "owners": ["李明", "王芳", "张伟", "陈晨"],
+      "slots": [10, 33, 33, 34, 10],
+      "missing_info": "无"
+    },
+    "business_match": true,
+    "prompting_match": false,
+    "deviation": "首轮只给名称/人数/时长，提问器未先主动追问缺失的目标/预算/筹备人员，而是由示例预填了这三项；仍按脚本在同一会话补充了目标、预算与人员后确认。业务链路最终结果（V01、80.00元、余420.00元、通过）与预期一致。",
+    "screenshot": "拓展版_E-T02_缺信息补齐.png"
+  }
+}
