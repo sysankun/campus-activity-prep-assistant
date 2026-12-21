@@ -1,0 +1,42 @@
+{
+  "workflow_id": "fe9b2333-d6cb-41c5-a7f1-7ad323511769",
+  "note": "平台真实试运行结果（华为云 AgentArts），对照 data/cases.json 预期。",
+  "results": {
+    "T01": {
+      "label": "T01 标准",
+      "observed": {"venue": "V01 教学样例研讨室", "total_cents": 8000, "remaining_cents": 42000, "verdict": "通过", "duration_min": 120, "slots": [10, 33, 33, 34, 10], "owners": ["李明", "王芳", "张伟", "陈晨"]},
+      "expect": {"venue": "V01", "total_cents": 8000, "remaining_cents": 42000, "verdict": "通过"},
+      "match": true
+    },
+    "T02": {
+      "label": "T02 预算不足",
+      "observed": {"venue": "V01 教学样例研讨室", "total_cents": 8000, "remaining_cents": -3000, "verdict": "需修改", "owners": ["李明", "王芳", "张伟", "陈晨"]},
+      "expect": {"venue": "V01", "total_cents": 8000, "remaining_cents": -3000, "verdict": "需修改"},
+      "match": true
+    },
+    "T03": {
+      "label": "T03 容量不足",
+      "observed": {"venue": null, "total_cents": 42000, "remaining_cents": 158000, "verdict": "需修改", "note": "无场地容纳200人；物资42000分在200000预算内"},
+      "expect": {"venue": null, "total_cents": 42000, "remaining_cents": 158000, "verdict": "需修改"},
+      "match": true
+    },
+    "T04": {
+      "label": "T04 需要更大场地",
+      "observed": {"venue": "V02 教学样例活动室", "total_cents": 24000, "remaining_cents": 26000, "verdict": "通过", "slots": [10, 33, 33, 34, 10], "owners": ["李明", "王芳", "张伟", "陈晨"], "note": "60人；水120+牌20+场地费100=240"},
+      "expect": {"venue": "V02", "total_cents": 24000, "remaining_cents": 26000, "verdict": "通过"},
+      "match": true
+    },
+    "T05": {
+      "label": "T05 目标缺失",
+      "observed": {"venue": "V01 教学样例研讨室", "total_cents": 8000, "remaining_cents": 42000, "verdict": "需补充", "duration_min": 120, "slots": [10, 33, 33, 34, 10], "owners": ["李明", "王芳", "张伟", "陈晨"], "missing": ["请补充活动目标"], "note": "purpose 为空；水30瓶60+牌1套20+场地0=80"},
+      "expect": {"venue": "V01", "total_cents": 8000, "remaining_cents": 42000, "verdict": "需补充"},
+      "match": true
+    },
+    "T06": {
+      "label": "T06 自定义读书会",
+      "observed": {"venue": "V02 教学样例活动室", "total_cents": 21000, "remaining_cents": 9000, "verdict": "通过", "duration_min": 90, "slots": [10, 23, 23, 24, 10], "owners": ["同学甲", "同学乙", "同学甲", "同学乙"], "note": "45人；水45瓶90+牌1套20+场地费100=210"},
+      "expect": {"venue": "V02", "total_cents": 21000, "remaining_cents": 9000, "verdict": "通过", "slots": [10, 23, 23, 24, 10], "owners": ["同学甲", "同学乙", "同学甲", "同学乙"]},
+      "match": true
+    }
+  }
+}
